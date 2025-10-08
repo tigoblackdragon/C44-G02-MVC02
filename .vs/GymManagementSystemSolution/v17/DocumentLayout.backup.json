@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1B8ADB-12C3-4179-A5F5-3C522615CB4C}|GymManagementDAL\\GymManagementDAL.csproj|c:\\users\\ahmed.taghyan\\source\\repos\\gymmanagementsystemsolution\\gymmanagementdal\\entities\\gymuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1B8ADB-12C3-4179-A5F5-3C522615CB4C}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\entities\\gymuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1B8ADB-12C3-4179-A5F5-3C522615CB4C}|GymManagementDAL\\GymManagementDAL.csproj|c:\\users\\ahmed.taghyan\\source\\repos\\gymmanagementsystemsolution\\gymmanagementdal\\entities\\enums\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1B8ADB-12C3-4179-A5F5-3C522615CB4C}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\entities\\enums\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1B8ADB-12C3-4179-A5F5-3C522615CB4C}|GymManagementDAL\\GymManagementDAL.csproj|c:\\users\\ahmed.taghyan\\source\\repos\\gymmanagementsystemsolution\\gymmanagementdal\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1B8ADB-12C3-4179-A5F5-3C522615CB4C}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFA4B1E6-EF4E-445D-9AE0-E97D2E6436BB}|ClassLibrary1\\GymManagementBLL.csproj|c:\\users\\ahmed.taghyan\\source\\repos\\gymmanagementsystemsolution\\classlibrary1\\gymmanagementbll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AFA4B1E6-EF4E-445D-9AE0-E97D2E6436BB}|ClassLibrary1\\GymManagementBLL.csproj|solutionrelative:classlibrary1\\gymmanagementbll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFA4B1E6-EF4E-445D-9AE0-E97D2E6436BB}|ClassLibrary1\\ClassLibrary1.csproj|c:\\users\\ahmed.taghyan\\source\\repos\\gymmanagementsystemsolution\\classlibrary1\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFA4B1E6-EF4E-445D-9AE0-E97D2E6436BB}|ClassLibrary1\\ClassLibrary1.csproj|solutionrelative:classlibrary1\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1B8ADB-12C3-4179-A5F5-3C522615CB4C}|GymManagementDAL\\GymManagementDAL.csproj|c:\\users\\ahmed.taghyan\\source\\repos\\gymmanagementsystemsolution\\gymmanagementdal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1B8ADB-12C3-4179-A5F5-3C522615CB4C}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5147088D-4880-46E3-AC8E-DF7E948051B9}|GymManagementPL\\GymManagementPL.csproj|c:\\users\\ahmed.taghyan\\source\\repos\\gymmanagementsystemsolution\\gymmanagementpl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5147088D-4880-46E3-AC8E-DF7E948051B9}|GymManagementPL\\GymManagementPL.csproj|solutionrelative:gymmanagementpl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5147088D-4880-46E3-AC8E-DF7E948051B9}|GymManagementPL\\GymManagementPL.csproj|c:\\users\\ahmed.taghyan\\source\\repos\\gymmanagementsystemsolution\\gymmanagementpl\\gymmanagementpl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5147088D-4880-46E3-AC8E-DF7E948051B9}|GymManagementPL\\GymManagementPL.csproj|solutionrelative:gymmanagementpl\\gymmanagementpl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Gender.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\Enums\\Gender.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Entities\\Enums\\Gender.cs",
+              "ToolTip": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\Enums\\Gender.cs",
+              "RelativeToolTip": "GymManagementDAL\\Entities\\Enums\\Gender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T11:56:50.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GymUser.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\GymUser.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Entities\\GymUser.cs",
+              "ToolTip": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\GymUser.cs",
+              "RelativeToolTip": "GymManagementDAL\\Entities\\GymUser.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwBQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T11:51:33.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Entities\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "GymManagementDAL\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T11:38:51.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GymManagementBLL",
+              "DocumentMoniker": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\ClassLibrary1\\GymManagementBLL.csproj",
+              "RelativeDocumentMoniker": "ClassLibrary1\\GymManagementBLL.csproj",
+              "ToolTip": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\ClassLibrary1\\GymManagementBLL.csproj",
+              "RelativeToolTip": "ClassLibrary1\\GymManagementBLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-08T11:28:32.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\ClassLibrary1\\Class1.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\Class1.cs",
+              "ToolTip": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\ClassLibrary1\\Class1.cs",
+              "RelativeToolTip": "ClassLibrary1\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T11:24:57.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\GymManagementDAL\\Class1.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Class1.cs",
+              "ToolTip": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\GymManagementDAL\\Class1.cs",
+              "RelativeToolTip": "GymManagementDAL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T11:24:04.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\GymManagementPL\\Program.cs",
+              "RelativeDocumentMoniker": "GymManagementPL\\Program.cs",
+              "ToolTip": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\GymManagementPL\\Program.cs",
+              "RelativeToolTip": "GymManagementPL\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T11:21:03.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GymManagementPL",
+              "DocumentMoniker": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\GymManagementPL\\GymManagementPL.csproj",
+              "RelativeDocumentMoniker": "GymManagementPL\\GymManagementPL.csproj",
+              "ToolTip": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\GymManagementPL\\GymManagementPL.csproj",
+              "RelativeToolTip": "GymManagementPL\\GymManagementPL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-08T11:20:13.172Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
