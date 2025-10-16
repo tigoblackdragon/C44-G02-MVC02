@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\ClassLibrary1\\GymManagementBLL.csproj": {}
+    "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\GymManagementBLL\\GymManagementBLL.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\ClassLibrary1\\GymManagementBLL.csproj": {
+    "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\GymManagementBLL\\GymManagementBLL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\ClassLibrary1\\GymManagementBLL.csproj",
+        "projectUniqueName": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\GymManagementBLL\\GymManagementBLL.csproj",
         "projectName": "GymManagementBLL",
-        "projectPath": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\ClassLibrary1\\GymManagementBLL.csproj",
+        "projectPath": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\GymManagementBLL\\GymManagementBLL.csproj",
         "packagesPath": "C:\\Users\\ahmed.taghyan\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\ClassLibrary1\\obj\\",
+        "outputPath": "C:\\Users\\ahmed.taghyan\\source\\repos\\GymManagementSystemSolution\\GymManagementBLL\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -118,6 +118,12 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

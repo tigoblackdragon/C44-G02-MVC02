@@ -1,4 +1,5 @@
 ﻿using GymManagementDAL.Entities.Enums;
+using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -16,6 +17,7 @@ namespace GymManagementDAL.Entities
         public Gender Gender { get; set; }
         public Address Address { get; set; }
     }
+    [Owned]
     class Address
     {
         public int BuildingNumber { get; set; }
